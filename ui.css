@@ -178,11 +178,11 @@ body {
 .uni-logo {
     width: 52px;
     height: 52px;
-    object-fit: contain;
+    object-fit: cover;
     flex-shrink: 0;
-    border-radius: var(--radius-sm);
-    background-color: var(--bg-subtle);
-    padding: 4px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    border: 1px solid var(--border-subtle);
 }
 
 .school-info {
@@ -320,6 +320,8 @@ body {
 }
 
 /* ==================CHANGES==================
+
+-> NOT PERMANENT!
 
 @import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&display=swap');
 /* move the @import line to the very top of the file */
